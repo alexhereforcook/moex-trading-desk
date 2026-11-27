@@ -1,0 +1,74 @@
+{
+  "name": "Long gold straddle 3950, expiry 17 Dec 2026",
+  "opened": "2026-11-13 14:32 MSK",
+  "broker": "Finam, Standard FORTS plan: 0.45 RUB per contract",
+  "exchange_fee_taker_rub": 17.13,
+  "broker_fee_rub": 0.45,
+  "underlying": "GDZ6",
+  "underlying_at_entry": 3940.9,
+  "rub_per_point_at_entry": 82.9803,
+  "expiry": "2026-12-17",
+  "legs": [
+    {
+      "secid": "GD3950BL6",
+      "name": "call 3950",
+      "type": "C",
+      "strike": 3950,
+      "qty": 1,
+      "entry": 109.2,
+      "bid_at_entry": 94.0,
+      "closed": {
+        "price": 17.2,
+        "time": "2026-11-23T13:59+03:00",
+        "rub_per_pt": 82.1911,
+        "fee_rub": 17.58,
+        "order": "X2-close-call"
+      }
+    },
+    {
+      "secid": "GD3950BX6",
+      "name": "put 3950",
+      "type": "P",
+      "strike": 3950,
+      "qty": 1,
+      "entry": 116.7,
+      "bid_at_entry": 91.1,
+      "closed": {
+        "price": 298.6999999999998,
+        "time": "2026-11-23T13:59+03:00",
+        "rub_per_pt": 82.1911,
+        "fee_rub": 54.09,
+        "order": "X1-close-put",
+        "method": "futures buy at ask + put exercise",
+        "futures_price": 3651.3
+      }
+    }
+  ],
+  "entry_rule": "market buy at ask — the price that would have been filled for sure at entry",
+  "alt_entry_mid": 205.5,
+  "accounting_notes": [
+    {
+      "date": "2026-11-23",
+      "note": "Correction of the accounting, not a change of the trade: the entry cost is now valued at the point value of the entry day (rub_per_point_at_entry 82.9803 RUB) instead of the current one. Before, marks after the entry day overstated P&L by entry_pts x (82.9803 - current) (178 RUB at 82.1911). history.csv rows of 2026-11-22 and 2026-11-23 corrected by the same amount; rows of 2026-11-13 used the entry rate already."
+    }
+  ],
+  "status": "closed",
+  "closed": "2026-11-23T13:59+03:00",
+  "final": {
+    "pnl_rub": 7112,
+    "pnl_pct_of_premium": 0.3787,
+    "entry_rub": 18780.41,
+    "put": {
+      "method": "futures buy at ask + exercise",
+      "futures_ask": 3651.3,
+      "locked_pts": 298.6999999999998,
+      "fees_rub": 54.09
+    },
+    "call": {
+      "sold_at_bid": 17.2,
+      "fees_rub": 17.58
+    },
+    "rub_per_pt": 82.1911,
+    "fees_note": "exercise fee includes Finam 0.45 RUB assumed, not verified"
+  }
+}

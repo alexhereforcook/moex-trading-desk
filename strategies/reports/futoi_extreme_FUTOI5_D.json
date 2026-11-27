@@ -1,0 +1,1085 @@
+{
+ "params": {
+  "window": 252,
+  "z": 2.0,
+  "hold": 20,
+  "lag_days": 14
+ },
+ "tickers": [
+  "Si",
+  "RTS",
+  "BR",
+  "GOLD",
+  "CNY"
+ ],
+ "version": "9c74e0271b",
+ "data_sha256": "1c6eab64c3196662",
+ "start": "2021-01-19",
+ "end": "2025-11-12",
+ "years": 4.813142,
+ "starts": {
+  "Si": "2021-01-19",
+  "RTS": "2021-01-19",
+  "BR": "2021-01-19",
+  "GOLD": "2021-01-19",
+  "CNY": "2023-05-04"
+ },
+ "holdout_start": "2025-11-13",
+ "dsr": 0.637794,
+ "psr0": 0.927452,
+ "n_trials": 10,
+ "ep": {
+  "entries": 55,
+  "clusters": 20,
+  "mean_z": 0.227465,
+  "t_entries": 1.260162,
+  "t_clusters": 0.93465,
+  "hit": 0.527273,
+  "mean_ret": 0.019744,
+  "long_share": 0.581818
+ },
+ "power": {
+  "entries": {
+   "n": 55,
+   "mde_episode_sd": 0.335293,
+   "mde_sharpe": 1.133422,
+   "sharpe_t2": 0.911624
+  },
+  "clusters": {
+   "n": 20,
+   "mde_episode_sd": 0.556021,
+   "mde_sharpe": 1.133422,
+   "sharpe_t2": 0.911624
+  }
+ },
+ "diag": [
+  {
+   "hold": 10,
+   "sharpe": 0.516813,
+   "sharpe_x2": 0.495983,
+   "entries": 72,
+   "annual": 0.055862,
+   "per_ticker": {
+    "Si": 0.274334,
+    "RTS": -0.001555,
+    "BR": 0.537659,
+    "GOLD": 0.021117,
+    "CNY": 0.601193
+   }
+  },
+  {
+   "hold": 15,
+   "sharpe": 0.725614,
+   "sharpe_x2": 0.706961,
+   "entries": 62,
+   "annual": 0.081074,
+   "per_ticker": {
+    "Si": 0.314329,
+    "RTS": -0.161254,
+    "BR": 1.057951,
+    "GOLD": -0.137523,
+    "CNY": 0.90344
+   }
+  },
+  {
+   "hold": 20,
+   "sharpe": 0.648118,
+   "sharpe_x2": 0.632628,
+   "entries": 55,
+   "annual": 0.077655,
+   "per_ticker": {
+    "Si": -0.142932,
+    "RTS": 0.668353,
+    "BR": 0.718706,
+    "GOLD": 0.09398,
+    "CNY": 0.421009
+   }
+  },
+  {
+   "hold": 25,
+   "sharpe": 0.85526,
+   "sharpe_x2": 0.841643,
+   "entries": 48,
+   "annual": 0.104036,
+   "per_ticker": {
+    "Si": 0.034831,
+    "RTS": 0.718939,
+    "BR": 0.817647,
+    "GOLD": 0.186565,
+    "CNY": 0.922997
+   }
+  },
+  {
+   "hold": 30,
+   "sharpe": 0.855783,
+   "sharpe_x2": 0.843679,
+   "entries": 46,
+   "annual": 0.118382,
+   "per_ticker": {
+    "Si": 0.541597,
+    "RTS": 0.655122,
+    "BR": 0.257832,
+    "GOLD": 0.107391,
+    "CNY": 1.257276
+   }
+  }
+ ],
+ "random": {
+  "n": 1000,
+  "p95": 0.782513,
+  "median": -0.002574,
+  "pct": 90.8
+ },
+ "noise": {
+  "n": 1000,
+  "share_profitable": 1.0,
+  "median_sharpe": 0.624925,
+  "annual_return_p5": 0.057428,
+  "annual_return_p50": 0.074761
+ },
+ "trade_boot": {
+  "n": 5000,
+  "trades": 55,
+  "annual_return": {
+   "p5": -0.012,
+   "p50": 0.0782,
+   "p95": 0.1744
+  },
+  "total_return": {
+   "p5": -0.0579,
+   "p50": 0.3765,
+   "p95": 0.8396
+  },
+  "max_dd": {
+   "p5": -0.324,
+   "p50": -0.1567,
+   "p95": -0.0796
+  },
+  "underwater_years": {
+   "p5": 0.6407,
+   "p50": 1.6345,
+   "p95": 4.0767
+  },
+  "prob_loss": 0.0754
+ },
+ "block_dd": {
+  "p5": -0.398825,
+  "p50": -0.208658,
+  "n": 5000,
+  "block_days": 20
+ },
+ "sharpe_ex_stress": 0.508266,
+ "lookahead": {
+  "pass": true,
+  "cuts": 20,
+  "changed": []
+ },
+ "criteria": [
+  {
+   "name": "pooled Sharpe after costs >= 0.91",
+   "value": 0.648118,
+   "pass": false
+  },
+  {
+   "name": "Sharpe at costs x2 >= 0.50",
+   "value": 0.632628,
+   "pass": true
+  },
+  {
+   "name": "Sharpe with ATR stress slippage (base) >= 0.50",
+   "value": 0.628107,
+   "pass": true
+  },
+  {
+   "name": "entries >= 40",
+   "value": 55,
+   "pass": true
+  },
+  {
+   "name": "independent time clusters >= 20",
+   "value": 20,
+   "pass": true
+  },
+  {
+   "name": "cluster-level t-stat of vol-normalised episode returns >= 2.0",
+   "value": 0.93465,
+   "pass": false
+  },
+  {
+   "name": "Deflated Sharpe (positioning family) >= 0.95",
+   "value": 0.637794,
+   "pass": false
+  },
+  {
+   "name": "instruments with a positive leg >= 4 of 5",
+   "value": 4,
+   "pass": true
+  },
+  {
+   "name": "regimes with a positive Sharpe >= 2 of 3",
+   "value": 3,
+   "pass": true
+  },
+  {
+   "name": "Sharpe without the 2022-02-21..03-31 stress window > 0.0",
+   "value": 0.508266,
+   "pass": true
+  },
+  {
+   "name": "calendar years positive >= 70%",
+   "value": 0.8,
+   "pass": true
+  },
+  {
+   "name": "neighbouring holds [15, 25] positive",
+   "value": [
+    0.73,
+    0.86
+   ],
+   "pass": true
+  },
+  {
+   "name": "look-ahead check",
+   "value": true,
+   "pass": true
+  },
+  {
+   "name": "beats random entries p95",
+   "value": 90.8,
+   "pass": false
+  },
+  {
+   "name": "execution noise p5 annual return > 0",
+   "value": 0.057428,
+   "pass": true
+  },
+  {
+   "name": "trade bootstrap p95 drawdown <= 30%",
+   "value": -0.324,
+   "pass": false
+  }
+ ],
+ "verdict": "NO RESULT",
+ "in_market": 0.562193,
+ "main": {
+  "m": {
+   "compound": false,
+   "underwater_years": 1.067762,
+   "underwater_from": "2022-03-09",
+   "underwater_to": "2023-04-03",
+   "vol": 0.119816,
+   "margin_used_avg": 0.10896,
+   "margin_used_max": 0.219931,
+   "days": 1222,
+   "start": "2021-01-19",
+   "end": "2025-11-12",
+   "cagr": 0.077655,
+   "sharpe": 0.648118,
+   "sortino": 1.030686,
+   "max_dd": -0.149974,
+   "cagr_margin": null,
+   "max_dd_margin": null,
+   "trades": 55,
+   "hit_rate": 0.581818,
+   "avg_bars": 19.654545,
+   "turnover_contracts": 1904.0,
+   "turnover_per_year": 392.641571,
+   "gross_rub": 385582.1977,
+   "cost_rub": 9016.1059,
+   "net_rub": 376566.0918,
+   "skew": 1.228327,
+   "kurtosis": 22.125595
+  },
+  "x2": {
+   "compound": false,
+   "underwater_years": 1.067762,
+   "underwater_from": "2022-03-09",
+   "underwater_to": "2023-04-03",
+   "vol": 0.119811,
+   "margin_used_avg": 0.10896,
+   "margin_used_max": 0.219931,
+   "days": 1222,
+   "start": "2021-01-19",
+   "end": "2025-11-12",
+   "cagr": 0.075796,
+   "sharpe": 0.632628,
+   "sortino": 1.005043,
+   "max_dd": -0.151251,
+   "cagr_margin": null,
+   "max_dd_margin": null,
+   "trades": 55,
+   "hit_rate": 0.581818,
+   "avg_bars": 19.654545,
+   "turnover_contracts": 1904.0,
+   "turnover_per_year": 392.641571,
+   "gross_rub": 385582.1977,
+   "cost_rub": 18032.2118,
+   "net_rub": 367549.9859,
+   "skew": 1.225835,
+   "kurtosis": 22.110605
+  },
+  "base": {
+   "compound": false,
+   "underwater_years": 1.073238,
+   "underwater_from": "2022-03-09",
+   "underwater_to": "2023-04-05",
+   "vol": 0.119789,
+   "margin_used_avg": 0.10896,
+   "margin_used_max": 0.219931,
+   "days": 1222,
+   "start": "2021-01-19",
+   "end": "2025-11-12",
+   "cagr": 0.07524,
+   "sharpe": 0.628107,
+   "sortino": 0.997336,
+   "max_dd": -0.151501,
+   "cagr_margin": null,
+   "max_dd_margin": null,
+   "trades": 55,
+   "hit_rate": 0.581818,
+   "avg_bars": 19.654545,
+   "turnover_contracts": 1904.0,
+   "turnover_per_year": 392.641571,
+   "gross_rub": 385582.1977,
+   "cost_rub": 20726.572911,
+   "net_rub": 364855.624789,
+   "skew": 1.219762,
+   "kurtosis": 22.059795
+  },
+  "severe": {
+   "compound": false,
+   "underwater_years": 1.415469,
+   "underwater_from": "2022-03-09",
+   "underwater_to": "2023-08-08",
+   "vol": 0.119745,
+   "margin_used_avg": 0.10896,
+   "margin_used_max": 0.219931,
+   "days": 1222,
+   "start": "2021-01-19",
+   "end": "2025-11-12",
+   "cagr": 0.06765,
+   "sharpe": 0.564953,
+   "sortino": 0.892981,
+   "max_dd": -0.156442,
+   "cagr_margin": null,
+   "max_dd_margin": null,
+   "trades": 55,
+   "hit_rate": 0.581818,
+   "avg_bars": 19.654545,
+   "turnover_contracts": 1904.0,
+   "turnover_per_year": 392.641571,
+   "gross_rub": 385582.1977,
+   "cost_rub": 57532.118733,
+   "net_rub": 328050.078967,
+   "skew": 1.199395,
+   "kurtosis": 21.907301
+  },
+  "gross": {
+   "compound": false,
+   "underwater_years": 1.067762,
+   "underwater_from": "2022-03-09",
+   "underwater_to": "2023-04-03",
+   "vol": 0.119823,
+   "margin_used_avg": 0.10896,
+   "margin_used_max": 0.219931,
+   "days": 1222,
+   "start": "2021-01-19",
+   "end": "2025-11-12",
+   "cagr": 0.079514,
+   "sharpe": 0.663601,
+   "sortino": 1.056364,
+   "max_dd": -0.148696,
+   "cagr_margin": null,
+   "max_dd_margin": null,
+   "trades": 55,
+   "hit_rate": 0.581818,
+   "avg_bars": 19.654545,
+   "turnover_contracts": 1904.0,
+   "turnover_per_year": 392.641571,
+   "gross_rub": 385582.1977,
+   "cost_rub": 0.0,
+   "net_rub": 385582.1977,
+   "skew": 1.230785,
+   "kurtosis": 22.139919
+  }
+ },
+ "legs": [
+  {
+   "ticker": "Si",
+   "start": "2021-01-19",
+   "entries": 11,
+   "long": 8,
+   "sharpe": -0.142932,
+   "pnl_rub": -39231.2,
+   "cost_rub": 774.2,
+   "share_pnl": -0.104181,
+   "avg_contracts": 7.986301
+  },
+  {
+   "ticker": "RTS",
+   "start": "2021-01-19",
+   "entries": 10,
+   "long": 1,
+   "sharpe": 0.668353,
+   "pnl_rub": 182366.0436,
+   "cost_rub": 1239.2448,
+   "share_pnl": 0.484287,
+   "avg_contracts": 2.103825
+  },
+  {
+   "ticker": "BR",
+   "start": "2021-01-19",
+   "entries": 13,
+   "long": 10,
+   "sharpe": 0.718706,
+   "pnl_rub": 161704.675,
+   "cost_rub": 3318.2934,
+   "share_pnl": 0.429419,
+   "avg_contracts": 5.276923
+  },
+  {
+   "ticker": "GOLD",
+   "start": "2021-01-19",
+   "entries": 13,
+   "long": 9,
+   "sharpe": 0.09398,
+   "pnl_rub": 26448.4732,
+   "cost_rub": 1730.4677,
+   "share_pnl": 0.070236,
+   "avg_contracts": 4.607692
+  },
+  {
+   "ticker": "CNY",
+   "start": "2023-05-04",
+   "entries": 8,
+   "long": 4,
+   "sharpe": 0.421009,
+   "pnl_rub": 45278.1,
+   "cost_rub": 1953.9,
+   "share_pnl": 0.120239,
+   "avg_contracts": 37.11875
+  }
+ ],
+ "regimes": [
+  {
+   "regime": "R1 pre-float",
+   "days": 0,
+   "trades": 0,
+   "sharpe": null,
+   "ret": null,
+   "flag": "no data",
+   "max_dd": null
+  },
+  {
+   "regime": "R2 float",
+   "days": 285,
+   "trades": 12,
+   "sharpe": 0.990111,
+   "ret": 0.146773,
+   "flag": "LOW SAMPLE",
+   "max_dd": -0.13393
+  },
+  {
+   "regime": "R3 sanctions",
+   "days": 588,
+   "trades": 24,
+   "sharpe": 0.730552,
+   "ret": 0.217928,
+   "flag": "LOW SAMPLE",
+   "max_dd": -0.135082
+  },
+  {
+   "regime": "R4 no USD",
+   "days": 349,
+   "trades": 19,
+   "sharpe": 0.106787,
+   "ret": 0.007871,
+   "flag": "LOW SAMPLE",
+   "max_dd": -0.142009
+  }
+ ],
+ "years_table": [
+  {
+   "year": 2021,
+   "sharpe": 0.047888,
+   "ret": 0.003829,
+   "entries": 8
+  },
+  {
+   "year": 2022,
+   "sharpe": 1.20999,
+   "ret": 0.189786,
+   "entries": 9
+  },
+  {
+   "year": 2023,
+   "sharpe": 0.072307,
+   "ret": 0.008051,
+   "entries": 16
+  },
+  {
+   "year": 2024,
+   "sharpe": 1.651535,
+   "ret": 0.215154,
+   "entries": 7
+  },
+  {
+   "year": 2025,
+   "sharpe": -0.449881,
+   "ret": -0.040254,
+   "entries": 15
+  }
+ ],
+ "episodes": [
+  {
+   "ticker": "GOLD",
+   "signal_date": "2021-01-22",
+   "entry": "2021-01-25",
+   "exit": "2021-02-22",
+   "direction": -1,
+   "ret": 0.037784,
+   "z": 0.707689,
+   "cluster": 0
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2021-02-10",
+   "entry": "2021-02-11",
+   "exit": "2021-03-15",
+   "direction": 1,
+   "ret": 0.134375,
+   "z": 2.004912,
+   "cluster": 0
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2021-04-05",
+   "entry": "2021-04-06",
+   "exit": "2021-05-05",
+   "direction": 1,
+   "ret": -0.019122,
+   "z": -0.607657,
+   "cluster": 1
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2021-04-06",
+   "entry": "2021-04-07",
+   "exit": "2021-05-06",
+   "direction": -1,
+   "ret": -0.072688,
+   "z": -1.08925,
+   "cluster": 1
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2021-05-05",
+   "entry": "2021-05-06",
+   "exit": "2021-06-03",
+   "direction": 1,
+   "ret": -0.024259,
+   "z": -0.783509,
+   "cluster": 1
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2021-11-19",
+   "entry": "2021-11-22",
+   "exit": "2021-12-20",
+   "direction": 1,
+   "ret": -0.030466,
+   "z": -0.805653,
+   "cluster": 2
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2021-11-26",
+   "entry": "2021-11-29",
+   "exit": "2021-12-27",
+   "direction": -1,
+   "ret": 0.001274,
+   "z": 0.018713,
+   "cluster": 2
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2021-12-06",
+   "entry": "2021-12-07",
+   "exit": "2022-01-05",
+   "direction": 1,
+   "ret": 0.009129,
+   "z": 0.287456,
+   "cluster": 2
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2022-01-03",
+   "entry": "2022-01-04",
+   "exit": "2022-02-01",
+   "direction": -1,
+   "ret": 0.120524,
+   "z": 1.571644,
+   "cluster": 2
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2022-01-18",
+   "entry": "2022-01-19",
+   "exit": "2022-02-16",
+   "direction": 1,
+   "ret": -0.020998,
+   "z": -0.612521,
+   "cluster": 2
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2022-02-04",
+   "entry": "2022-02-07",
+   "exit": "2022-03-09",
+   "direction": -1,
+   "ret": 0.466618,
+   "z": 4.086083,
+   "cluster": 2
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2022-02-25",
+   "entry": "2022-02-28",
+   "exit": "2022-03-30",
+   "direction": 1,
+   "ret": -0.031874,
+   "z": -0.919925,
+   "cluster": 2
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2022-03-01",
+   "entry": "2022-03-02",
+   "exit": "2022-04-01",
+   "direction": 1,
+   "ret": 0.135208,
+   "z": 1.423081,
+   "cluster": 2
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2022-04-08",
+   "entry": "2022-04-11",
+   "exit": "2022-05-13",
+   "direction": -1,
+   "ret": -0.071984,
+   "z": -0.207574,
+   "cluster": 3
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2022-04-20",
+   "entry": "2022-04-21",
+   "exit": "2022-05-25",
+   "direction": 1,
+   "ret": -0.047111,
+   "z": -0.851485,
+   "cluster": 3
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2022-06-23",
+   "entry": "2022-06-24",
+   "exit": "2022-07-22",
+   "direction": 1,
+   "ret": -0.063962,
+   "z": -1.847497,
+   "cluster": 4
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2022-10-18",
+   "entry": "2022-10-19",
+   "exit": "2022-11-17",
+   "direction": 1,
+   "ret": 0.067582,
+   "z": 1.961454,
+   "cluster": 5
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2023-01-11",
+   "entry": "2023-01-12",
+   "exit": "2023-02-09",
+   "direction": -1,
+   "ret": 0.023128,
+   "z": 0.333981,
+   "cluster": 6
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2023-01-30",
+   "entry": "2023-01-31",
+   "exit": "2023-03-01",
+   "direction": 1,
+   "ret": -0.046155,
+   "z": -1.219498,
+   "cluster": 6
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2023-03-03",
+   "entry": "2023-03-06",
+   "exit": "2023-04-04",
+   "direction": 1,
+   "ret": 0.070745,
+   "z": 2.070948,
+   "cluster": 7
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2023-03-15",
+   "entry": "2023-03-16",
+   "exit": "2023-04-13",
+   "direction": 1,
+   "ret": 0.14508,
+   "z": 1.723003,
+   "cluster": 7
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2023-04-14",
+   "entry": "2023-04-17",
+   "exit": "2023-05-17",
+   "direction": 1,
+   "ret": -0.165403,
+   "z": -1.944725,
+   "cluster": 8
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2023-04-27",
+   "entry": "2023-04-28",
+   "exit": "2023-05-30",
+   "direction": 1,
+   "ret": 0.005722,
+   "z": 0.1634,
+   "cluster": 8
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2023-07-17",
+   "entry": "2023-07-18",
+   "exit": "2023-08-15",
+   "direction": 1,
+   "ret": 0.085605,
+   "z": 1.145169,
+   "cluster": 9
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2023-07-17",
+   "entry": "2023-07-18",
+   "exit": "2023-08-15",
+   "direction": -1,
+   "ret": -0.006513,
+   "z": -0.130586,
+   "cluster": 9
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2023-07-20",
+   "entry": "2023-07-21",
+   "exit": "2023-08-18",
+   "direction": 1,
+   "ret": 0.017845,
+   "z": 0.430948,
+   "cluster": 9
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2023-07-21",
+   "entry": "2023-07-24",
+   "exit": "2023-08-21",
+   "direction": 1,
+   "ret": 0.028277,
+   "z": 0.637714,
+   "cluster": 9
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2023-08-22",
+   "entry": "2023-08-23",
+   "exit": "2023-09-20",
+   "direction": 1,
+   "ret": 0.122484,
+   "z": 1.930981,
+   "cluster": 10
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2023-08-24",
+   "entry": "2023-08-25",
+   "exit": "2023-09-22",
+   "direction": 1,
+   "ret": 0.027102,
+   "z": 0.591216,
+   "cluster": 10
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2023-08-29",
+   "entry": "2023-08-30",
+   "exit": "2023-09-27",
+   "direction": 1,
+   "ret": -0.000465,
+   "z": -0.010886,
+   "cluster": 10
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2023-09-28",
+   "entry": "2023-09-29",
+   "exit": "2023-10-27",
+   "direction": 1,
+   "ret": -0.04502,
+   "z": -1.12216,
+   "cluster": 11
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2023-10-26",
+   "entry": "2023-10-27",
+   "exit": "2023-11-24",
+   "direction": 1,
+   "ret": -0.06234,
+   "z": -1.406561,
+   "cluster": 11
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2023-10-27",
+   "entry": "2023-10-30",
+   "exit": "2023-11-27",
+   "direction": 1,
+   "ret": -0.044619,
+   "z": -1.067251,
+   "cluster": 11
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2024-01-26",
+   "entry": "2024-01-29",
+   "exit": "2024-02-27",
+   "direction": 1,
+   "ret": -0.011083,
+   "z": -0.25718,
+   "cluster": 12
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2024-03-15",
+   "entry": "2024-03-18",
+   "exit": "2024-04-15",
+   "direction": 1,
+   "ret": 0.095494,
+   "z": 3.524536,
+   "cluster": 13
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2024-06-13",
+   "entry": "2024-06-14",
+   "exit": "2024-07-12",
+   "direction": -1,
+   "ret": 0.010469,
+   "z": 0.444863,
+   "cluster": 14
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2024-07-11",
+   "entry": "2024-07-12",
+   "exit": "2024-08-09",
+   "direction": 1,
+   "ret": -0.003493,
+   "z": -0.086579,
+   "cluster": 14
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2024-07-24",
+   "entry": "2024-07-25",
+   "exit": "2024-08-22",
+   "direction": -1,
+   "ret": 0.055358,
+   "z": 1.059459,
+   "cluster": 14
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2024-07-25",
+   "entry": "2024-07-26",
+   "exit": "2024-08-23",
+   "direction": -1,
+   "ret": 0.132346,
+   "z": 2.424825,
+   "cluster": 14
+  },
+  {
+   "ticker": "RTS",
+   "signal_date": "2024-09-04",
+   "entry": "2024-09-05",
+   "exit": "2024-10-03",
+   "direction": -1,
+   "ret": 0.002795,
+   "z": 0.039795,
+   "cluster": 15
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2025-01-09",
+   "entry": "2025-01-10",
+   "exit": "2025-02-07",
+   "direction": -1,
+   "ret": 0.038482,
+   "z": 0.76097,
+   "cluster": 16
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-01-23",
+   "entry": "2025-01-24",
+   "exit": "2025-02-21",
+   "direction": 1,
+   "ret": -0.022177,
+   "z": -0.336294,
+   "cluster": 16
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2025-02-07",
+   "entry": "2025-02-10",
+   "exit": "2025-03-10",
+   "direction": -1,
+   "ret": -0.01105,
+   "z": -0.257622,
+   "cluster": 16
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2025-02-10",
+   "entry": "2025-02-11",
+   "exit": "2025-03-11",
+   "direction": -1,
+   "ret": 0.115044,
+   "z": 2.056896,
+   "cluster": 16
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-02-26",
+   "entry": "2025-02-27",
+   "exit": "2025-03-27",
+   "direction": -1,
+   "ret": -0.027363,
+   "z": -0.530384,
+   "cluster": 16
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2025-03-12",
+   "entry": "2025-03-13",
+   "exit": "2025-04-10",
+   "direction": -1,
+   "ret": 0.046816,
+   "z": 0.883377,
+   "cluster": 16
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2025-03-24",
+   "entry": "2025-03-25",
+   "exit": "2025-04-22",
+   "direction": -1,
+   "ret": -0.114166,
+   "z": -3.390243,
+   "cluster": 16
+  },
+  {
+   "ticker": "CNY",
+   "signal_date": "2025-04-11",
+   "entry": "2025-04-14",
+   "exit": "2025-05-14",
+   "direction": -1,
+   "ret": 0.030084,
+   "z": 0.508311,
+   "cluster": 16
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-04-17",
+   "entry": "2025-04-18",
+   "exit": "2025-05-20",
+   "direction": -1,
+   "ret": 0.016865,
+   "z": 0.199294,
+   "cluster": 16
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-06-25",
+   "entry": "2025-06-26",
+   "exit": "2025-07-24",
+   "direction": 1,
+   "ret": 0.013277,
+   "z": 0.097096,
+   "cluster": 17
+  },
+  {
+   "ticker": "GOLD",
+   "signal_date": "2025-07-04",
+   "entry": "2025-07-07",
+   "exit": "2025-08-04",
+   "direction": -1,
+   "ret": -0.005725,
+   "z": -0.087862,
+   "cluster": 17
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-08-12",
+   "entry": "2025-08-13",
+   "exit": "2025-09-10",
+   "direction": 1,
+   "ret": 0.019108,
+   "z": 0.173638,
+   "cluster": 18
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2025-08-15",
+   "entry": "2025-08-18",
+   "exit": "2025-09-15",
+   "direction": -1,
+   "ret": -0.035038,
+   "z": -1.055245,
+   "cluster": 18
+  },
+  {
+   "ticker": "BR",
+   "signal_date": "2025-10-07",
+   "entry": "2025-10-08",
+   "exit": "2025-11-06",
+   "direction": 1,
+   "ret": -0.00272,
+   "z": -0.043921,
+   "cluster": 19
+  },
+  {
+   "ticker": "Si",
+   "signal_date": "2025-10-16",
+   "entry": "2025-10-17",
+   "exit": "2025-11-12",
+   "direction": -1,
+   "ret": -0.002919,
+   "z": -0.078814,
+   "cluster": 19
+  }
+ ]
+}

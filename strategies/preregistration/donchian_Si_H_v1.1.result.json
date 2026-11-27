@@ -1,0 +1,38 @@
+{
+  "params": {
+    "entry": 40,
+    "exit": 20,
+    "sizing": "vol"
+  },
+  "version": "47a5ef7d25",
+  "holdout_start": "2025-11-13",
+  "holdout_end": "2026-11-13",
+  "replay": false,
+  "normal": {
+    "sharpe": 1.7296481231187846,
+    "cagr": 0.18278929133858268,
+    "max_dd": -0.057444300000000004,
+    "trades": 55,
+    "vol": 0.10568004491514113
+  },
+  "stress": {
+    "sharpe": 1.6033578515043874,
+    "cagr": 0.17020611853456138,
+    "max_dd": -0.05869220277468168
+  },
+  "criteria": [
+    {
+      "name": "Sharpe after costs with stress slippage > 0.3",
+      "pass": true
+    },
+    {
+      "name": "max drawdown (stress) not worse than -24.3%",
+      "pass": true
+    },
+    {
+      "name": "round trips >= 41",
+      "pass": true
+    }
+  ],
+  "verdict": "PASS"
+}

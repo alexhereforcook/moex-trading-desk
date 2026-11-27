@@ -1,0 +1,80 @@
+[
+  {
+    "id": "P1-2026-11-23",
+    "secid": "GD3950BX6",
+    "side": "sell",
+    "qty": 1,
+    "limit": 305.0,
+    "valid_until": "2026-11-23T18:50:00+03:00",
+    "status": "cancelled",
+    "created": "2026-11-23 MSK",
+    "note": "close the 3950 put; limit = parity bid (call bid 17.2 + 3950 - GDZ6 offer 3654.6); fills only on a real ISS bid >= 312, at the bid; entry fees; expires at the end of the main session; cancelled by the owner: full close now",
+    "amended": [
+      {
+        "at": "2026-11-23 13:50 MSK",
+        "limit_from": 312.0,
+        "limit_to": 305.0,
+        "by": "owner (ladder 312 -> 305 today, 295 tomorrow)"
+      }
+    ],
+    "closed_at": "2026-11-23T13:59+03:00"
+  },
+  {
+    "id": "P2-2026-11-24",
+    "secid": "GD3950BX6",
+    "side": "sell",
+    "qty": 1,
+    "limit": 295.0,
+    "valid_from": "2026-11-24T10:00:00+03:00",
+    "valid_until": "2026-11-24T18:50:00+03:00",
+    "status": "cancelled",
+    "if_unfilled": "P1-2026-11-23",
+    "note": "owner's ladder step 2: main session of 2026-11-24, only if P1 expired unfilled; same fill rules; cancelled by the owner on 2026-11-23: replaced by L3 (futures lock + exercise)",
+    "closed_at": "2026-11-23T14:10+03:00"
+  },
+  {
+    "id": "L3-2026-11-24",
+    "type": "futures_lock",
+    "secid": "GD3950BX6",
+    "futures": "GDZ6",
+    "qty": 1,
+    "exercise": true,
+    "valid_from": "2026-11-24T10:05:00+03:00",
+    "valid_until": "2026-11-24T18:50:00+03:00",
+    "status": "cancelled",
+    "if_unfilled": "P1-2026-11-23",
+    "fut_fee_rub": 39.36,
+    "exercise_fee_rub": 14.73,
+    "fees_source": "futures: Finam 0.45 + MOEX BUYSELLFEE 38.91 (ISS GDZ6, 2026-11-23); exercise: MOEX EXERCISEFEE 14.28 (ISS GD3950BX6) + Finam 0.45 assumed, NOT VERIFIED (Finam's exercise fee not checked)",
+    "note": "owner 2026-11-23: if P1 expires unfilled, at 10:05 on 2026-11-24 buy 1 GDZ6 at the ISS ask and exercise the American put (short GDZ6 at 3950 offsets the long): K - ask locked, no margin after the clearing nets the two futures; the put's remaining time value is given up; cancelled by the owner: full close now",
+    "closed_at": "2026-11-23T13:59+03:00"
+  },
+  {
+    "id": "X1-close-put",
+    "type": "futures_lock",
+    "secid": "GD3950BX6",
+    "futures": "GDZ6",
+    "qty": 1,
+    "exercise": true,
+    "valid_until": "2026-11-23T23:59:51.845284+03:00",
+    "status": "filled",
+    "fut_fee_rub": 39.36,
+    "exercise_fee_rub": 14.73,
+    "note": "owner: close now - buy 1 GDZ6 at the ISS ask + exercise the American put",
+    "fill_price": 3651.3,
+    "filled_at": "2026-11-23T13:59+03:00",
+    "locked_pts": 298.6999999999998
+  },
+  {
+    "id": "X2-close-call",
+    "secid": "GD3950BL6",
+    "side": "sell",
+    "qty": 1,
+    "limit": 17.2,
+    "valid_until": "2026-11-23T23:59:51.845284+03:00",
+    "status": "filled",
+    "note": "owner: close now - sell the call at the ISS bid, entry fees 17.58",
+    "fill_price": 17.2,
+    "filled_at": "2026-11-23T13:59+03:00"
+  }
+]

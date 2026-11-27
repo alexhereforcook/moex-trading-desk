@@ -1,0 +1,3 @@
+time,strategy,version,params_hash,params,ticker,tf,start,end,sharpe,cagr,max_dd,trades
+2026-11-14T02:07:03,donchian,87e11f4a28,79ade19ab0,"{""entry"": 40, ""exit"": 20, ""sizing"": ""vol""}",Si,H,2025-11-13,2026-11-13,1.6833,0.1757,-0.0645,59
+2026-11-15T13:57:54,donchian,47a5ef7d25,79ade19ab0,"{""entry"": 40, ""exit"": 20, ""sizing"": ""vol""}",Si,H,2025-11-13,2026-11-13,1.7296,0.1828,-0.0574,55

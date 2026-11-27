@@ -1,0 +1,95 @@
+{
+  "version": "9c74e0271b",
+  "data_sha256": "1c6eab64c3196662",
+  "start": "2021-01-19",
+  "end": "2025-11-12",
+  "sharpe": 0.6481184751892375,
+  "dsr": 0.6377943102605509,
+  "n_trials": 10,
+  "criteria": [
+    {
+      "name": "pooled Sharpe after costs >= 0.91",
+      "value": 0.6481184751892375,
+      "pass": false
+    },
+    {
+      "name": "Sharpe at costs x2 >= 0.50",
+      "value": 0.6326278644804341,
+      "pass": true
+    },
+    {
+      "name": "Sharpe with ATR stress slippage (base) >= 0.50",
+      "value": 0.6281074821530128,
+      "pass": true
+    },
+    {
+      "name": "entries >= 40",
+      "value": 55,
+      "pass": true
+    },
+    {
+      "name": "independent time clusters >= 20",
+      "value": 20,
+      "pass": true
+    },
+    {
+      "name": "cluster-level t-stat of vol-normalised episode returns >= 2.0",
+      "value": 0.9346497983821711,
+      "pass": false
+    },
+    {
+      "name": "Deflated Sharpe (positioning family) >= 0.95",
+      "value": 0.6377943102605509,
+      "pass": false
+    },
+    {
+      "name": "instruments with a positive leg >= 4 of 5",
+      "value": 4,
+      "pass": true
+    },
+    {
+      "name": "regimes with a positive Sharpe >= 2 of 3",
+      "value": 3,
+      "pass": true
+    },
+    {
+      "name": "Sharpe without the 2022-02-21..03-31 stress window > 0.0",
+      "value": 0.508265635777962,
+      "pass": true
+    },
+    {
+      "name": "calendar years positive >= 70%",
+      "value": 0.8,
+      "pass": true
+    },
+    {
+      "name": "neighbouring holds [15, 25] positive",
+      "value": [
+        0.73,
+        0.86
+      ],
+      "pass": true
+    },
+    {
+      "name": "look-ahead check",
+      "value": true,
+      "pass": true
+    },
+    {
+      "name": "beats random entries p95",
+      "value": 90.8,
+      "pass": false
+    },
+    {
+      "name": "execution noise p5 annual return > 0",
+      "value": 0.057427951370084405,
+      "pass": true
+    },
+    {
+      "name": "trade bootstrap p95 drawdown <= 30%",
+      "value": -0.324,
+      "pass": false
+    }
+  ],
+  "verdict": "NO RESULT"
+}

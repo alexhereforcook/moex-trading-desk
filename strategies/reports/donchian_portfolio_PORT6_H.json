@@ -1,0 +1,546 @@
+{
+ "strategy": "donchian_portfolio",
+ "ticker": "PORT6",
+ "tf": "H",
+ "version": "7c54319a63",
+ "params": {
+  "entry": 40,
+  "exit": 20
+ },
+ "tickers": [
+  "Si",
+  "CNY",
+  "BR",
+  "GOLD",
+  "RTS",
+  "MIX"
+ ],
+ "period": [
+  "2011-12-19",
+  "2025-11-12"
+ ],
+ "holdout_start": "2025-11-13",
+ "reserve_after": "2026-11-15",
+ "portfolio": {
+  "sharpe": 0.783284,
+  "cagr": 0.107915,
+  "vol": 0.137772,
+  "max_dd": -0.186555,
+  "trades": 4059,
+  "cost_rub": 432040.9618,
+  "underwater_years": 2.762491
+ },
+ "portfolio_x2_sharpe": 0.554976,
+ "portfolio_stress_sharpe": 0.58578,
+ "si_h": {
+  "sharpe": 1.225677,
+  "cagr": 0.147852,
+  "vol": 0.120629,
+  "max_dd": -0.135539,
+  "trades": 684,
+  "cost_rub": 66385.2,
+  "underwater_years": 1.155373
+ },
+ "dsr": 0.212448,
+ "dsr_si": 0.817651,
+ "n_trials": 211,
+ "alone": {
+  "Si": {
+   "sharpe": 1.225677,
+   "cagr": 0.147852,
+   "vol": 0.120629,
+   "max_dd": -0.135539,
+   "trades": 684,
+   "cost_rub": 66385.2,
+   "underwater_years": 1.155373
+  },
+  "CNY": {
+   "sharpe": 0.658153,
+   "cagr": 0.074361,
+   "vol": 0.112984,
+   "max_dd": -0.181888,
+   "trades": 184,
+   "cost_rub": 54270.45,
+   "underwater_years": 0.982888
+  },
+  "BR": {
+   "sharpe": 0.260104,
+   "cagr": 0.029226,
+   "vol": 0.112363,
+   "max_dd": -0.284019,
+   "trades": 830,
+   "cost_rub": 158281.911,
+   "underwater_years": 4.640657
+  },
+  "GOLD": {
+   "sharpe": 0.390577,
+   "cagr": 0.043489,
+   "vol": 0.111346,
+   "max_dd": -0.201513,
+   "trades": 769,
+   "cost_rub": 124376.1481,
+   "underwater_years": 3.8987
+  },
+  "RTS": {
+   "sharpe": 0.336837,
+   "cagr": 0.038447,
+   "vol": 0.114142,
+   "max_dd": -0.338101,
+   "trades": 795,
+   "cost_rub": 94969.1852,
+   "underwater_years": 5.075975
+  },
+  "MIX": {
+   "sharpe": 0.344852,
+   "cagr": 0.040087,
+   "vol": 0.116243,
+   "max_dd": -0.440471,
+   "trades": 771,
+   "cost_rub": 155806.2,
+   "underwater_years": 10.039699
+  }
+ },
+ "corr_alone": {
+  "Si": {
+   "Si": 1.0,
+   "CNY": 0.732,
+   "BR": 0.2,
+   "GOLD": 0.086,
+   "RTS": 0.464,
+   "MIX": 0.169
+  },
+  "CNY": {
+   "Si": 0.732,
+   "CNY": 1.0,
+   "BR": 0.026,
+   "GOLD": -0.01,
+   "RTS": 0.217,
+   "MIX": 0.022
+  },
+  "BR": {
+   "Si": 0.2,
+   "CNY": 0.026,
+   "BR": 1.0,
+   "GOLD": 0.054,
+   "RTS": 0.164,
+   "MIX": 0.108
+  },
+  "GOLD": {
+   "Si": 0.086,
+   "CNY": -0.01,
+   "BR": 0.054,
+   "GOLD": 1.0,
+   "RTS": 0.059,
+   "MIX": 0.054
+  },
+  "RTS": {
+   "Si": 0.464,
+   "CNY": 0.217,
+   "BR": 0.164,
+   "GOLD": 0.059,
+   "RTS": 1.0,
+   "MIX": 0.604
+  },
+  "MIX": {
+   "Si": 0.169,
+   "CNY": 0.022,
+   "BR": 0.108,
+   "GOLD": 0.054,
+   "RTS": 0.604,
+   "MIX": 1.0
+  }
+ },
+ "contribution": [
+  {
+   "ticker": "Si",
+   "pnl_rub": 814710.0,
+   "share_pnl": 0.54419,
+   "risk_share": 0.209483,
+   "sharpe_in_portfolio": 1.161054,
+   "trades": 687,
+   "cost_rub": 47824.0,
+   "avg_contracts": 8.01708
+  },
+  {
+   "ticker": "CNY",
+   "pnl_rub": 93321.8,
+   "share_pnl": 0.062335,
+   "risk_share": 0.044837,
+   "sharpe_in_portfolio": 0.601324,
+   "trades": 184,
+   "cost_rub": 32440.2,
+   "avg_contracts": 27.060525
+  },
+  {
+   "ticker": "BR",
+   "pnl_rub": 94748.9998,
+   "share_pnl": 0.063288,
+   "risk_share": 0.165423,
+   "sharpe_in_portfolio": 0.133462,
+   "trades": 830,
+   "cost_rub": 105393.2317,
+   "avg_contracts": 5.075495
+  },
+  {
+   "ticker": "GOLD",
+   "pnl_rub": 162138.6341,
+   "share_pnl": 0.108301,
+   "risk_share": 0.153303,
+   "sharpe_in_portfolio": 0.224119,
+   "trades": 773,
+   "cost_rub": 91081.8657,
+   "avg_contracts": 4.728698
+  },
+  {
+   "ticker": "RTS",
+   "pnl_rub": 119323.9979,
+   "share_pnl": 0.079703,
+   "risk_share": 0.222298,
+   "sharpe_in_portfolio": 0.179689,
+   "trades": 802,
+   "cost_rub": 56344.4144,
+   "avg_contracts": 1.583133
+  },
+  {
+   "ticker": "MIX",
+   "pnl_rub": 212862.75,
+   "share_pnl": 0.142183,
+   "risk_share": 0.204655,
+   "sharpe_in_portfolio": 0.296936,
+   "trades": 783,
+   "cost_rub": 98957.25,
+   "avg_contracts": 1.51059
+  }
+ ],
+ "regimes": [
+  {
+   "regime": "R1 pre-float",
+   "days": 720,
+   "trades": 690,
+   "sharpe": 0.298875,
+   "ret": 0.087041,
+   "max_dd": -0.16782,
+   "flag": ""
+  },
+  {
+   "regime": "R2 float",
+   "days": 1840,
+   "trades": 2084,
+   "sharpe": 0.728311,
+   "ret": 0.985617,
+   "max_dd": -0.175527,
+   "flag": ""
+  },
+  {
+   "regime": "R3 sanctions",
+   "days": 587,
+   "trades": 746,
+   "sharpe": 0.605139,
+   "ret": 0.188295,
+   "max_dd": -0.121134,
+   "flag": ""
+  },
+  {
+   "regime": "R4 no USD",
+   "days": 349,
+   "trades": 539,
+   "sharpe": 2.284612,
+   "ret": 0.527832,
+   "max_dd": -0.058073,
+   "flag": ""
+  }
+ ],
+ "noise": {
+  "n": 1000,
+  "share_profitable": 0.788,
+  "median_sharpe": 0.2333,
+  "annual_return_p5": -0.018796,
+  "annual_return_p50": 0.033079
+ },
+ "block_dd": {
+  "p5": -0.396544,
+  "p50": -0.237356,
+  "n": 5000,
+  "block_days": 20
+ },
+ "random": {
+  "n": 1000,
+  "p95": 0.161501,
+  "pct": 100.0,
+  "median": -0.280398
+ },
+ "lookahead": {
+  "pass": true,
+  "cuts": 5,
+  "changed": []
+ },
+ "accounts": [
+  {
+   "account": 300000,
+   "contracts_median": {
+    "Si": 2.0,
+    "CNY": 8.0,
+    "BR": 1.0,
+    "GOLD": 1.0,
+    "RTS": 1.0,
+    "MIX": 1.0
+   },
+   "flat_when_signal": 0.307037,
+   "vol": 0.129644,
+   "sharpe": 0.591558,
+   "max_dd": -0.229269,
+   "corr_fractional": 0.881741,
+   "margin_max": 0.679068,
+   "margin_avg": 0.212842
+  },
+  {
+   "account": 500000,
+   "contracts_median": {
+    "Si": 3.0,
+    "CNY": 13.0,
+    "BR": 2.0,
+    "GOLD": 2.0,
+    "RTS": 1.0,
+    "MIX": 1.0
+   },
+   "flat_when_signal": 0.13706,
+   "vol": 0.138505,
+   "sharpe": 0.714869,
+   "max_dd": -0.203844,
+   "corr_fractional": 0.944411,
+   "margin_max": 0.6857,
+   "margin_avg": 0.223784
+  },
+  {
+   "account": 1000000,
+   "contracts_median": {
+    "Si": 6.0,
+    "CNY": 26.0,
+    "BR": 4.0,
+    "GOLD": 4.0,
+    "RTS": 1.0,
+    "MIX": 1.0
+   },
+   "flat_when_signal": 0.027454,
+   "vol": 0.137772,
+   "sharpe": 0.783284,
+   "max_dd": -0.186555,
+   "corr_fractional": 0.982047,
+   "margin_max": 0.666932,
+   "margin_avg": 0.223369
+  },
+  {
+   "account": 2000000,
+   "contracts_median": {
+    "Si": 11.0,
+    "CNY": 52.0,
+    "BR": 8.0,
+    "GOLD": 8.0,
+    "RTS": 3.0,
+    "MIX": 3.0
+   },
+   "flat_when_signal": 0.010497,
+   "vol": 0.139583,
+   "sharpe": 0.83384,
+   "max_dd": -0.180672,
+   "corr_fractional": 0.994436,
+   "margin_max": 0.681694,
+   "margin_avg": 0.222587
+  },
+  {
+   "account": 3000000,
+   "contracts_median": {
+    "Si": 17.0,
+    "CNY": 78.0,
+    "BR": 12.0,
+    "GOLD": 12.0,
+    "RTS": 4.0,
+    "MIX": 4.0
+   },
+   "flat_when_signal": 0.008857,
+   "vol": 0.137821,
+   "sharpe": 0.806302,
+   "max_dd": -0.185366,
+   "corr_fractional": 0.998859,
+   "margin_max": 0.676773,
+   "margin_avg": 0.222572
+  },
+  {
+   "account": 5000000,
+   "contracts_median": {
+    "Si": 28.0,
+    "CNY": 130.0,
+    "BR": 20.0,
+    "GOLD": 20.0,
+    "RTS": 7.0,
+    "MIX": 6.0
+   },
+   "flat_when_signal": 0.00823,
+   "vol": 0.137396,
+   "sharpe": 0.79289,
+   "max_dd": -0.190689,
+   "corr_fractional": 0.999622,
+   "margin_max": 0.678742,
+   "margin_avg": 0.22236
+  },
+  {
+   "account": 10000000,
+   "contracts_median": {
+    "Si": 56.0,
+    "CNY": 259.0,
+    "BR": 40.0,
+    "GOLD": 41.0,
+    "RTS": 13.0,
+    "MIX": 13.0
+   },
+   "flat_when_signal": 0.00823,
+   "vol": 0.137433,
+   "sharpe": 0.808074,
+   "max_dd": -0.187222,
+   "corr_fractional": 0.999868,
+   "margin_max": 0.679031,
+   "margin_avg": 0.222337
+  }
+ ],
+ "grid": [
+  {
+   "entry": 10,
+   "exit": 5,
+   "sharpe": 0.159484,
+   "trades": 13284
+  },
+  {
+   "entry": 20,
+   "exit": 5,
+   "sharpe": 0.462989,
+   "trades": 9451
+  },
+  {
+   "entry": 20,
+   "exit": 10,
+   "sharpe": 0.346372,
+   "trades": 7487
+  },
+  {
+   "entry": 20,
+   "exit": 15,
+   "sharpe": 0.540511,
+   "trades": 6386
+  },
+  {
+   "entry": 30,
+   "exit": 5,
+   "sharpe": 0.664913,
+   "trades": 7594
+  },
+  {
+   "entry": 30,
+   "exit": 10,
+   "sharpe": 0.504639,
+   "trades": 6092
+  },
+  {
+   "entry": 30,
+   "exit": 15,
+   "sharpe": 0.758695,
+   "trades": 5248
+  },
+  {
+   "entry": 30,
+   "exit": 20,
+   "sharpe": 0.700454,
+   "trades": 4717
+  },
+  {
+   "entry": 40,
+   "exit": 5,
+   "sharpe": 0.783125,
+   "trades": 6514
+  },
+  {
+   "entry": 40,
+   "exit": 10,
+   "sharpe": 0.646597,
+   "trades": 5221
+  },
+  {
+   "entry": 40,
+   "exit": 15,
+   "sharpe": 0.78706,
+   "trades": 4508
+  },
+  {
+   "entry": 40,
+   "exit": 20,
+   "sharpe": 0.783284,
+   "trades": 4068
+  },
+  {
+   "entry": 40,
+   "exit": 30,
+   "sharpe": 0.914019,
+   "trades": 3426
+  },
+  {
+   "entry": 55,
+   "exit": 5,
+   "sharpe": 0.883173,
+   "trades": 5539
+  },
+  {
+   "entry": 55,
+   "exit": 10,
+   "sharpe": 0.763978,
+   "trades": 4420
+  },
+  {
+   "entry": 55,
+   "exit": 15,
+   "sharpe": 0.922681,
+   "trades": 3816
+  },
+  {
+   "entry": 55,
+   "exit": 20,
+   "sharpe": 0.981439,
+   "trades": 3444
+  },
+  {
+   "entry": 55,
+   "exit": 30,
+   "sharpe": 1.122822,
+   "trades": 2903
+  },
+  {
+   "entry": 80,
+   "exit": 5,
+   "sharpe": 0.970204,
+   "trades": 4561
+  },
+  {
+   "entry": 80,
+   "exit": 10,
+   "sharpe": 0.812368,
+   "trades": 3639
+  },
+  {
+   "entry": 80,
+   "exit": 15,
+   "sharpe": 0.958536,
+   "trades": 3138
+  },
+  {
+   "entry": 80,
+   "exit": 20,
+   "sharpe": 1.036822,
+   "trades": 2838
+  },
+  {
+   "entry": 80,
+   "exit": 30,
+   "sharpe": 1.19236,
+   "trades": 2395
+  }
+ ],
+ "verdict": "Portfolio Sharpe 0.78 vs Si H 1.23, max DD -18.7% vs -13.6%, DSR 0.21 vs 0.82 (211 trend trials). Diversification did NOT help: the other instruments' trend edge with these parameters is too weak (stand-alone Sharpe 0.26..0.66) to pay for the risk budget they take from Si; Si still makes 54% of the P&L. Status: does not qualify for paper trading on its own (protocol items failed, see tables)."
+}

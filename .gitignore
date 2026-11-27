@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+strategies/broker/certs/server_chain.txt
+# market data is downloaded locally, never committed
+/data/
+engines/volatility/data/*
+!engines/volatility/data/.gitkeep
+engines/volatility/paper_trade/history.csv
